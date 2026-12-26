@@ -14,7 +14,7 @@ I’m Ashraful, a software engineering student in Šiauliai, Lithuania. I’m ex
 <tr>
 <td width="50%" valign="top">
 
-#### [Distributed file indexer ↗](https://github.com/Ash2003SE/OOP-Exam-Task)
+#### [Distributed file indexer](https://github.com/Ash2003SE/OOP-Exam-Task)
 
 Two scanners count words in text files. A central process collects the results through named pipes.
 
@@ -23,7 +23,7 @@ Two scanners count words in text files. A central process collects the results t
 </td>
 <td width="50%" valign="top">
 
-#### [Password manager ↗](https://github.com/Ash2003SE/PHP-Exam)
+#### [Password manager](https://github.com/Ash2003SE/PHP-Exam)
 
 A web app for creating accounts, generating passwords and storing encrypted entries for each service.
 
