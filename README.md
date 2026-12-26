@@ -1,19 +1,36 @@
-# Md Ashraful
+![Md Ashraful — Python & AI Developer](./banner.svg)
 
-**Python & AI Developer** · Software Engineering Student · Šiauliai, Lithuania
+### About me
 
-I’m focusing on Python and applied AI. My coursework has taken me from counting words across multiple processes in C# to building a web application that manages passwords in PHP.
+I’m Ashraful, a software engineering student in Šiauliai, Lithuania. I’m exploring how to use Python and machine learning to automate everyday tasks. My coursework covers backend development, databases and communication between processes.
 
-## Selected projects
+### Languages & tools
 
-### [Distributed file indexer](https://github.com/Ash2003SE/OOP-Exam-Task)
-Two scanners count words in text files and send their results through named pipes to a central process. This project explores how to divide work between processes and combine their results.
+![Python, C#, .NET, PHP, MySQL and HTML](https://skillicons.dev/icons?i=py,cs,dotnet,php,mysql,html&theme=dark)
 
-`C#` · `.NET` · `Named pipes`
+### Featured projects
 
-### [Password manager](https://github.com/Ash2003SE/PHP-Exam)
-A coursework project that lets users create an account, generate passwords and store encrypted entries for different services.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`PHP` · `MySQL` · `Object-oriented programming`
+#### [Distributed file indexer ↗](https://github.com/Ash2003SE/OOP-Exam-Task)
 
-[Browse all repositories →](https://github.com/Ash2003SE?tab=repositories)
+Two scanners count words in text files. A central process collects the results through named pipes.
+
+`C#` `.NET` `Named pipes`
+
+</td>
+<td width="50%" valign="top">
+
+#### [Password manager ↗](https://github.com/Ash2003SE/PHP-Exam)
+
+A web app for creating accounts, generating passwords and storing encrypted entries for each service.
+
+`PHP` `MySQL` `OOP`
+
+</td>
+</tr>
+</table>
+
+[Explore all repositories →](https://github.com/Ash2003SE?tab=repositories)
