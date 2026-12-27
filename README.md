@@ -2,6 +2,10 @@
 
 I’m Ashraful, a software engineering student at Vilnius University based in Šiauliai, Lithuania. I use Python to build forecasting models and backend services.
 
+### Languages & tools
+
+![Python, C#, .NET, PHP, MySQL and HTML](https://skillicons.dev/icons?i=py,cs,dotnet,php,mysql,html&theme=dark)
+
 ### Featured projects
 
 | Project | What I built | Tools |
